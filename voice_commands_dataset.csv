@@ -1,0 +1,474 @@
+phrase,intent,slots,lang,notes
+light on,LIGHT_ON,{},en,
+turn the light on,LIGHT_ON,{},en,
+turn on the light,LIGHT_ON,{},en,
+cabin light on,LIGHT_ON,{},en,
+switch on the cabin lights,LIGHT_ON,{},en,
+reading light on,LIGHT_ON,{},en,
+please turn on the lights,LIGHT_ON,{},en,
+lights please,LIGHT_ON,{},en,
+lights up,LIGHT_ON,{},en,
+light off,LIGHT_OFF,{},en,
+turn the light off,LIGHT_OFF,{},en,
+turn off the light,LIGHT_OFF,{},en,
+cabin light off,LIGHT_OFF,{},en,
+switch off the cabin lights,LIGHT_OFF,{},en,
+reading light off,LIGHT_OFF,{},en,
+kill the lights,LIGHT_OFF,{},en,
+lights down,LIGHT_OFF,{},en,
+電気つけて,LIGHT_ON,{},ja,
+ライトつけて,LIGHT_ON,{},ja,
+ライトオン,LIGHT_ON,{},ja,
+ルームランプつけて,LIGHT_ON,{},ja,
+車内灯つけて,LIGHT_ON,{},ja,
+電気をつけて,LIGHT_ON,{},ja,
+照明オン,LIGHT_ON,{},ja,
+電気消して,LIGHT_OFF,{},ja,
+ライト消して,LIGHT_OFF,{},ja,
+ライトオフ,LIGHT_OFF,{},ja,
+ルームランプ消して,LIGHT_OFF,{},ja,
+車内灯消して,LIGHT_OFF,{},ja,
+照明オフ,LIGHT_OFF,{},ja,
+ambient light red,AMBIENT_SET_COLOR,"{""color"": ""red""}",en,
+set ambient to red,AMBIENT_SET_COLOR,"{""color"": ""red""}",en,
+make ambient red,AMBIENT_SET_COLOR,"{""color"": ""red""}",en,
+LED red,AMBIENT_SET_COLOR,"{""color"": ""red""}",en,
+cabin LEDs red,AMBIENT_SET_COLOR,"{""color"": ""red""}",en,
+change ambient color to red,AMBIENT_SET_COLOR,"{""color"": ""red""}",en,
+アンビエントを赤,AMBIENT_SET_COLOR,"{""color"": ""red""}",ja,
+赤にして,AMBIENT_SET_COLOR,"{""color"": ""red""}",ja,
+LEDを赤に,AMBIENT_SET_COLOR,"{""color"": ""red""}",ja,
+車内の色を赤,AMBIENT_SET_COLOR,"{""color"": ""red""}",ja,
+アンビエントライト赤,AMBIENT_SET_COLOR,"{""color"": ""red""}",ja,
+ambient light blue,AMBIENT_SET_COLOR,"{""color"": ""blue""}",en,
+set ambient to blue,AMBIENT_SET_COLOR,"{""color"": ""blue""}",en,
+make ambient blue,AMBIENT_SET_COLOR,"{""color"": ""blue""}",en,
+LED blue,AMBIENT_SET_COLOR,"{""color"": ""blue""}",en,
+cabin LEDs blue,AMBIENT_SET_COLOR,"{""color"": ""blue""}",en,
+change ambient color to blue,AMBIENT_SET_COLOR,"{""color"": ""blue""}",en,
+アンビエントを青,AMBIENT_SET_COLOR,"{""color"": ""blue""}",ja,
+青にして,AMBIENT_SET_COLOR,"{""color"": ""blue""}",ja,
+LEDを青に,AMBIENT_SET_COLOR,"{""color"": ""blue""}",ja,
+車内の色を青,AMBIENT_SET_COLOR,"{""color"": ""blue""}",ja,
+アンビエントライト青,AMBIENT_SET_COLOR,"{""color"": ""blue""}",ja,
+ambient light green,AMBIENT_SET_COLOR,"{""color"": ""green""}",en,
+set ambient to green,AMBIENT_SET_COLOR,"{""color"": ""green""}",en,
+make ambient green,AMBIENT_SET_COLOR,"{""color"": ""green""}",en,
+LED green,AMBIENT_SET_COLOR,"{""color"": ""green""}",en,
+cabin LEDs green,AMBIENT_SET_COLOR,"{""color"": ""green""}",en,
+change ambient color to green,AMBIENT_SET_COLOR,"{""color"": ""green""}",en,
+アンビエントを緑,AMBIENT_SET_COLOR,"{""color"": ""green""}",ja,
+緑にして,AMBIENT_SET_COLOR,"{""color"": ""green""}",ja,
+LEDを緑に,AMBIENT_SET_COLOR,"{""color"": ""green""}",ja,
+車内の色を緑,AMBIENT_SET_COLOR,"{""color"": ""green""}",ja,
+アンビエントライト緑,AMBIENT_SET_COLOR,"{""color"": ""green""}",ja,
+ambient light purple,AMBIENT_SET_COLOR,"{""color"": ""purple""}",en,
+set ambient to purple,AMBIENT_SET_COLOR,"{""color"": ""purple""}",en,
+make ambient purple,AMBIENT_SET_COLOR,"{""color"": ""purple""}",en,
+LED purple,AMBIENT_SET_COLOR,"{""color"": ""purple""}",en,
+cabin LEDs purple,AMBIENT_SET_COLOR,"{""color"": ""purple""}",en,
+change ambient color to purple,AMBIENT_SET_COLOR,"{""color"": ""purple""}",en,
+アンビエントを紫,AMBIENT_SET_COLOR,"{""color"": ""purple""}",ja,
+紫にして,AMBIENT_SET_COLOR,"{""color"": ""purple""}",ja,
+LEDを紫に,AMBIENT_SET_COLOR,"{""color"": ""purple""}",ja,
+車内の色を紫,AMBIENT_SET_COLOR,"{""color"": ""purple""}",ja,
+アンビエントライト紫,AMBIENT_SET_COLOR,"{""color"": ""purple""}",ja,
+ambient light yellow,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",en,
+set ambient to yellow,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",en,
+make ambient yellow,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",en,
+LED yellow,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",en,
+cabin LEDs yellow,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",en,
+change ambient color to yellow,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",en,
+アンビエントを黄,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",ja,
+黄にして,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",ja,
+LEDを黄に,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",ja,
+車内の色を黄,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",ja,
+アンビエントライト黄,AMBIENT_SET_COLOR,"{""color"": ""yellow""}",ja,
+ambient light orange,AMBIENT_SET_COLOR,"{""color"": ""orange""}",en,
+set ambient to orange,AMBIENT_SET_COLOR,"{""color"": ""orange""}",en,
+make ambient orange,AMBIENT_SET_COLOR,"{""color"": ""orange""}",en,
+LED orange,AMBIENT_SET_COLOR,"{""color"": ""orange""}",en,
+cabin LEDs orange,AMBIENT_SET_COLOR,"{""color"": ""orange""}",en,
+change ambient color to orange,AMBIENT_SET_COLOR,"{""color"": ""orange""}",en,
+アンビエントをオレンジ,AMBIENT_SET_COLOR,"{""color"": ""orange""}",ja,
+オレンジにして,AMBIENT_SET_COLOR,"{""color"": ""orange""}",ja,
+LEDをオレンジに,AMBIENT_SET_COLOR,"{""color"": ""orange""}",ja,
+車内の色をオレンジ,AMBIENT_SET_COLOR,"{""color"": ""orange""}",ja,
+アンビエントライトオレンジ,AMBIENT_SET_COLOR,"{""color"": ""orange""}",ja,
+ambient light pink,AMBIENT_SET_COLOR,"{""color"": ""pink""}",en,
+set ambient to pink,AMBIENT_SET_COLOR,"{""color"": ""pink""}",en,
+make ambient pink,AMBIENT_SET_COLOR,"{""color"": ""pink""}",en,
+LED pink,AMBIENT_SET_COLOR,"{""color"": ""pink""}",en,
+cabin LEDs pink,AMBIENT_SET_COLOR,"{""color"": ""pink""}",en,
+change ambient color to pink,AMBIENT_SET_COLOR,"{""color"": ""pink""}",en,
+アンビエントをピンク,AMBIENT_SET_COLOR,"{""color"": ""pink""}",ja,
+ピンクにして,AMBIENT_SET_COLOR,"{""color"": ""pink""}",ja,
+LEDをピンクに,AMBIENT_SET_COLOR,"{""color"": ""pink""}",ja,
+車内の色をピンク,AMBIENT_SET_COLOR,"{""color"": ""pink""}",ja,
+アンビエントライトピンク,AMBIENT_SET_COLOR,"{""color"": ""pink""}",ja,
+ambient light white,AMBIENT_SET_COLOR,"{""color"": ""white""}",en,
+set ambient to white,AMBIENT_SET_COLOR,"{""color"": ""white""}",en,
+make ambient white,AMBIENT_SET_COLOR,"{""color"": ""white""}",en,
+LED white,AMBIENT_SET_COLOR,"{""color"": ""white""}",en,
+cabin LEDs white,AMBIENT_SET_COLOR,"{""color"": ""white""}",en,
+change ambient color to white,AMBIENT_SET_COLOR,"{""color"": ""white""}",en,
+アンビエントを白,AMBIENT_SET_COLOR,"{""color"": ""white""}",ja,
+白にして,AMBIENT_SET_COLOR,"{""color"": ""white""}",ja,
+LEDを白に,AMBIENT_SET_COLOR,"{""color"": ""white""}",ja,
+車内の色を白,AMBIENT_SET_COLOR,"{""color"": ""white""}",ja,
+アンビエントライト白,AMBIENT_SET_COLOR,"{""color"": ""white""}",ja,
+ambient light warm,AMBIENT_SET_COLOR,"{""color"": ""warm""}",en,
+set ambient to warm,AMBIENT_SET_COLOR,"{""color"": ""warm""}",en,
+make ambient warm,AMBIENT_SET_COLOR,"{""color"": ""warm""}",en,
+LED warm,AMBIENT_SET_COLOR,"{""color"": ""warm""}",en,
+cabin LEDs warm,AMBIENT_SET_COLOR,"{""color"": ""warm""}",en,
+change ambient color to warm,AMBIENT_SET_COLOR,"{""color"": ""warm""}",en,
+アンビエントを暖色,AMBIENT_SET_COLOR,"{""color"": ""warm""}",ja,
+暖色にして,AMBIENT_SET_COLOR,"{""color"": ""warm""}",ja,
+LEDを暖色に,AMBIENT_SET_COLOR,"{""color"": ""warm""}",ja,
+車内の色を暖色,AMBIENT_SET_COLOR,"{""color"": ""warm""}",ja,
+アンビエントライト暖色,AMBIENT_SET_COLOR,"{""color"": ""warm""}",ja,
+ambient light cool,AMBIENT_SET_COLOR,"{""color"": ""cool""}",en,
+set ambient to cool,AMBIENT_SET_COLOR,"{""color"": ""cool""}",en,
+make ambient cool,AMBIENT_SET_COLOR,"{""color"": ""cool""}",en,
+LED cool,AMBIENT_SET_COLOR,"{""color"": ""cool""}",en,
+cabin LEDs cool,AMBIENT_SET_COLOR,"{""color"": ""cool""}",en,
+change ambient color to cool,AMBIENT_SET_COLOR,"{""color"": ""cool""}",en,
+アンビエントを寒色,AMBIENT_SET_COLOR,"{""color"": ""cool""}",ja,
+寒色にして,AMBIENT_SET_COLOR,"{""color"": ""cool""}",ja,
+LEDを寒色に,AMBIENT_SET_COLOR,"{""color"": ""cool""}",ja,
+車内の色を寒色,AMBIENT_SET_COLOR,"{""color"": ""cool""}",ja,
+アンビエントライト寒色,AMBIENT_SET_COLOR,"{""color"": ""cool""}",ja,
+ambient light cyan,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",en,
+set ambient to cyan,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",en,
+make ambient cyan,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",en,
+LED cyan,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",en,
+cabin LEDs cyan,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",en,
+change ambient color to cyan,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",en,
+アンビエントをシアン,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",ja,
+シアンにして,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",ja,
+LEDをシアンに,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",ja,
+車内の色をシアン,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",ja,
+アンビエントライトシアン,AMBIENT_SET_COLOR,"{""color"": ""cyan""}",ja,
+make it warmer,AMBIENT_WARMER,{},en,
+warmer color,AMBIENT_WARMER,{},en,
+shift to warm,AMBIENT_WARMER,{},en,
+暖色にして,AMBIENT_WARMER,{},ja,
+もっと暖かい色,AMBIENT_WARMER,{},ja,
+色を暖かくして,AMBIENT_WARMER,{},ja,
+make it cooler,AMBIENT_COOLER,{},en,
+cooler color,AMBIENT_COOLER,{},en,
+shift to cool,AMBIENT_COOLER,{},en,
+寒色にして,AMBIENT_COOLER,{},ja,
+もっと涼しい色,AMBIENT_COOLER,{},ja,
+色を冷たくして,AMBIENT_COOLER,{},ja,
+volume up,VOLUME_UP,{},en,
+turn up the volume,VOLUME_UP,{},en,
+increase volume,VOLUME_UP,{},en,
+louder,VOLUME_UP,{},en,
+音量上げて,VOLUME_UP,{},ja,
+ボリューム上げて,VOLUME_UP,{},ja,
+大きくして,VOLUME_UP,{},ja,
+volume down,VOLUME_DOWN,{},en,
+turn down the volume,VOLUME_DOWN,{},en,
+decrease volume,VOLUME_DOWN,{},en,
+quieter,VOLUME_DOWN,{},en,
+音量下げて,VOLUME_DOWN,{},ja,
+ボリューム下げて,VOLUME_DOWN,{},ja,
+小さくして,VOLUME_DOWN,{},ja,
+mute,MUTE,{},en,
+mute audio,MUTE,{},en,
+silence please,MUTE,{},en,
+ミュート,MUTE,{},ja,
+音を消して,MUTE,{},ja,
+消音にして,MUTE,{},ja,
+next track,TRACK_NEXT,{},en,
+skip song,TRACK_NEXT,{},en,
+next song,TRACK_NEXT,{},en,
+次の曲,TRACK_NEXT,{},ja,
+次へ,TRACK_NEXT,{},ja,
+スキップ,TRACK_NEXT,{},ja,
+previous track,TRACK_PREV,{},en,
+go back a track,TRACK_PREV,{},en,
+previous song,TRACK_PREV,{},en,
+前の曲,TRACK_PREV,{},ja,
+戻って,TRACK_PREV,{},ja,
+前へ,TRACK_PREV,{},ja,
+play,PLAY,{},en,
+resume,PLAY,{},en,
+start playback,PLAY,{},en,
+再生,PLAY,{},ja,
+再開して,PLAY,{},ja,
+プレイして,PLAY,{},ja,
+pause,PAUSE,{},en,
+pause the music,PAUSE,{},en,
+hold,PAUSE,{},en,
+一時停止,PAUSE,{},ja,
+ポーズ,PAUSE,{},ja,
+止めて,PAUSE,{},ja,
+AC on,AC_ON,{},en,
+turn on the AC,AC_ON,{},en,
+air conditioning on,AC_ON,{},en,
+エアコンつけて,AC_ON,{},ja,
+ACつけて,AC_ON,{},ja,
+クーラーオン,AC_ON,{},ja,
+AC off,AC_OFF,{},en,
+turn off the AC,AC_OFF,{},en,
+air conditioning off,AC_OFF,{},en,
+エアコン消して,AC_OFF,{},ja,
+AC消して,AC_OFF,{},ja,
+クーラーオフ,AC_OFF,{},ja,
+increase temperature,TEMP_UP,{},en,
+warmer,TEMP_UP,{},en,
+raise temperature,TEMP_UP,{},en,
+温度上げて,TEMP_UP,{},ja,
+暖かくして,TEMP_UP,{},ja,
+温度を高くして,TEMP_UP,{},ja,
+decrease temperature,TEMP_DOWN,{},en,
+cooler,TEMP_DOWN,{},en,
+lower temperature,TEMP_DOWN,{},en,
+温度下げて,TEMP_DOWN,{},ja,
+涼しくして,TEMP_DOWN,{},ja,
+温度を低くして,TEMP_DOWN,{},ja,
+set temperature to 20,TEMP_SET,"{""degrees_c"": 20}",en,
+20 degrees please,TEMP_SET,"{""degrees_c"": 20}",en,
+20度にして,TEMP_SET,"{""degrees_c"": 20}",ja,
+温度20度,TEMP_SET,"{""degrees_c"": 20}",ja,
+set temperature to 21,TEMP_SET,"{""degrees_c"": 21}",en,
+21 degrees please,TEMP_SET,"{""degrees_c"": 21}",en,
+21度にして,TEMP_SET,"{""degrees_c"": 21}",ja,
+温度21度,TEMP_SET,"{""degrees_c"": 21}",ja,
+set temperature to 22,TEMP_SET,"{""degrees_c"": 22}",en,
+22 degrees please,TEMP_SET,"{""degrees_c"": 22}",en,
+22度にして,TEMP_SET,"{""degrees_c"": 22}",ja,
+温度22度,TEMP_SET,"{""degrees_c"": 22}",ja,
+set temperature to 23,TEMP_SET,"{""degrees_c"": 23}",en,
+23 degrees please,TEMP_SET,"{""degrees_c"": 23}",en,
+23度にして,TEMP_SET,"{""degrees_c"": 23}",ja,
+温度23度,TEMP_SET,"{""degrees_c"": 23}",ja,
+set temperature to 24,TEMP_SET,"{""degrees_c"": 24}",en,
+24 degrees please,TEMP_SET,"{""degrees_c"": 24}",en,
+24度にして,TEMP_SET,"{""degrees_c"": 24}",ja,
+温度24度,TEMP_SET,"{""degrees_c"": 24}",ja,
+set temperature to 25,TEMP_SET,"{""degrees_c"": 25}",en,
+25 degrees please,TEMP_SET,"{""degrees_c"": 25}",en,
+25度にして,TEMP_SET,"{""degrees_c"": 25}",ja,
+温度25度,TEMP_SET,"{""degrees_c"": 25}",ja,
+set temperature to 26,TEMP_SET,"{""degrees_c"": 26}",en,
+26 degrees please,TEMP_SET,"{""degrees_c"": 26}",en,
+26度にして,TEMP_SET,"{""degrees_c"": 26}",ja,
+温度26度,TEMP_SET,"{""degrees_c"": 26}",ja,
+defog front,DEFOG_FRONT,{},en,
+front defogger on,DEFOG_FRONT,{},en,
+defrost windshield,DEFOG_FRONT,{},en,
+デフロント,DEFOG_FRONT,{},ja,
+フロントデフロスターつけて,DEFOG_FRONT,{},ja,
+フロント曇り取り,DEFOG_FRONT,{},ja,
+seat heater on driver,SEAT_HEATER_ON,"{""seat"": ""driver""}",en,
+driver seat heater on,SEAT_HEATER_ON,"{""seat"": ""driver""}",en,
+turn on driver seat heater,SEAT_HEATER_ON,"{""seat"": ""driver""}",en,
+シートヒーターつけて（運転席）,SEAT_HEATER_ON,"{""seat"": ""driver""}",ja,
+運転席のシートヒーターオン,SEAT_HEATER_ON,"{""seat"": ""driver""}",ja,
+運転席シートあったかくして,SEAT_HEATER_ON,"{""seat"": ""driver""}",ja,
+seat heater off driver,SEAT_HEATER_OFF,"{""seat"": ""driver""}",en,
+driver seat heater off,SEAT_HEATER_OFF,"{""seat"": ""driver""}",en,
+turn off driver seat heater,SEAT_HEATER_OFF,"{""seat"": ""driver""}",en,
+シートヒーター消して（運転席）,SEAT_HEATER_OFF,"{""seat"": ""driver""}",ja,
+運転席のシートヒーターオフ,SEAT_HEATER_OFF,"{""seat"": ""driver""}",ja,
+運転席シート冷まして,SEAT_HEATER_OFF,"{""seat"": ""driver""}",ja,
+seat heater on passenger,SEAT_HEATER_ON,"{""seat"": ""passenger""}",en,
+passenger seat heater on,SEAT_HEATER_ON,"{""seat"": ""passenger""}",en,
+turn on passenger seat heater,SEAT_HEATER_ON,"{""seat"": ""passenger""}",en,
+シートヒーターつけて（助手席）,SEAT_HEATER_ON,"{""seat"": ""passenger""}",ja,
+助手席のシートヒーターオン,SEAT_HEATER_ON,"{""seat"": ""passenger""}",ja,
+助手席シートあったかくして,SEAT_HEATER_ON,"{""seat"": ""passenger""}",ja,
+seat heater off passenger,SEAT_HEATER_OFF,"{""seat"": ""passenger""}",en,
+passenger seat heater off,SEAT_HEATER_OFF,"{""seat"": ""passenger""}",en,
+turn off passenger seat heater,SEAT_HEATER_OFF,"{""seat"": ""passenger""}",en,
+シートヒーター消して（助手席）,SEAT_HEATER_OFF,"{""seat"": ""passenger""}",ja,
+助手席のシートヒーターオフ,SEAT_HEATER_OFF,"{""seat"": ""passenger""}",ja,
+助手席シート冷まして,SEAT_HEATER_OFF,"{""seat"": ""passenger""}",ja,
+heat up the seat,SEAT_LEVEL_UP,{},en,
+increase seat heat,SEAT_LEVEL_UP,{},en,
+強くして（シート）,SEAT_LEVEL_UP,{},ja,
+シートもっと暖かく,SEAT_LEVEL_UP,{},ja,
+cool down the seat,SEAT_LEVEL_DOWN,{},en,
+decrease seat heat,SEAT_LEVEL_DOWN,{},en,
+弱くして（シート）,SEAT_LEVEL_DOWN,{},ja,
+シート弱く,SEAT_LEVEL_DOWN,{},ja,
+open driver window,WINDOW_OPEN,"{""seat"": ""driver""}",en,
+driver window down,WINDOW_OPEN,"{""seat"": ""driver""}",en,
+roll down the driver window,WINDOW_OPEN,"{""seat"": ""driver""}",en,
+運転席の窓開けて,WINDOW_OPEN,"{""seat"": ""driver""}",ja,
+運転席の窓下げて,WINDOW_OPEN,"{""seat"": ""driver""}",ja,
+close driver window,WINDOW_CLOSE,"{""seat"": ""driver""}",en,
+driver window up,WINDOW_CLOSE,"{""seat"": ""driver""}",en,
+roll up the driver window,WINDOW_CLOSE,"{""seat"": ""driver""}",en,
+運転席の窓閉めて,WINDOW_CLOSE,"{""seat"": ""driver""}",ja,
+運転席の窓上げて,WINDOW_CLOSE,"{""seat"": ""driver""}",ja,
+open passenger window,WINDOW_OPEN,"{""seat"": ""passenger""}",en,
+passenger window down,WINDOW_OPEN,"{""seat"": ""passenger""}",en,
+roll down the passenger window,WINDOW_OPEN,"{""seat"": ""passenger""}",en,
+助手席の窓開けて,WINDOW_OPEN,"{""seat"": ""passenger""}",ja,
+助手席の窓下げて,WINDOW_OPEN,"{""seat"": ""passenger""}",ja,
+close passenger window,WINDOW_CLOSE,"{""seat"": ""passenger""}",en,
+passenger window up,WINDOW_CLOSE,"{""seat"": ""passenger""}",en,
+roll up the passenger window,WINDOW_CLOSE,"{""seat"": ""passenger""}",en,
+助手席の窓閉めて,WINDOW_CLOSE,"{""seat"": ""passenger""}",ja,
+助手席の窓上げて,WINDOW_CLOSE,"{""seat"": ""passenger""}",ja,
+lock doors,DOOR_LOCK,{},en,
+lock the car,DOOR_LOCK,{},en,
+secure the doors,DOOR_LOCK,{},en,
+ドアロックして,DOOR_LOCK,{},ja,
+ロックして,DOOR_LOCK,{},ja,
+車をロック,DOOR_LOCK,{},ja,
+unlock doors,DOOR_UNLOCK,{},en,
+unlock the car,DOOR_UNLOCK,{},en,
+open the locks,DOOR_UNLOCK,{},en,
+ドア解除して,DOOR_UNLOCK,{},ja,
+アンロックして,DOOR_UNLOCK,{},ja,
+ロック解除,DOOR_UNLOCK,{},ja,
+navigate to home,NAV_HOME,{},en,
+route to home,NAV_HOME,{},en,
+自宅へナビ,NAV_HOME,{},ja,
+自宅に案内して,NAV_HOME,{},ja,
+navigate to work,NAV_WORK,{},en,
+route to work,NAV_WORK,{},en,
+職場へナビ,NAV_WORK,{},ja,
+勤務先に案内して,NAV_WORK,{},ja,
+nearest gas station,NAV_POI,"{""poi"": ""gas station""}",en,
+find gas station nearby,NAV_POI,"{""poi"": ""gas station""}",en,
+take me to the closest gas station,NAV_POI,"{""poi"": ""gas station""}",en,
+nearest charging station,NAV_POI,"{""poi"": ""charging station""}",en,
+find charging station nearby,NAV_POI,"{""poi"": ""charging station""}",en,
+take me to the closest charging station,NAV_POI,"{""poi"": ""charging station""}",en,
+nearest coffee shop,NAV_POI,"{""poi"": ""coffee shop""}",en,
+find coffee shop nearby,NAV_POI,"{""poi"": ""coffee shop""}",en,
+take me to the closest coffee shop,NAV_POI,"{""poi"": ""coffee shop""}",en,
+nearest convenience store,NAV_POI,"{""poi"": ""convenience store""}",en,
+find convenience store nearby,NAV_POI,"{""poi"": ""convenience store""}",en,
+take me to the closest convenience store,NAV_POI,"{""poi"": ""convenience store""}",en,
+nearest restaurant,NAV_POI,"{""poi"": ""restaurant""}",en,
+find restaurant nearby,NAV_POI,"{""poi"": ""restaurant""}",en,
+take me to the closest restaurant,NAV_POI,"{""poi"": ""restaurant""}",en,
+nearest hospital,NAV_POI,"{""poi"": ""hospital""}",en,
+find hospital nearby,NAV_POI,"{""poi"": ""hospital""}",en,
+take me to the closest hospital,NAV_POI,"{""poi"": ""hospital""}",en,
+最寄りのガソリンスタンド,NAV_POI,"{""poi"": ""var""}",ja,
+近くの充電スポット,NAV_POI,"{""poi"": ""var""}",ja,
+近くのコンビニ,NAV_POI,"{""poi"": ""var""}",ja,
+近くのカフェ,NAV_POI,"{""poi"": ""var""}",ja,
+近くの病院,NAV_POI,"{""poi"": ""var""}",ja,
+cancel route,NAV_CANCEL,{},en,
+stop navigation,NAV_CANCEL,{},en,
+ルート中止,NAV_CANCEL,{},ja,
+ナビやめて,NAV_CANCEL,{},ja,
+hey car,HOTWORD,{},en,
+okay drive,HOTWORD,{},en,
+hey honda,HOTWORD,{},en,
+ヘイカー,HOTWORD,{},ja,
+オーケードライブ,HOTWORD,{},ja,
+ねえホンダ,HOTWORD,{},ja,
+hello,GREETING,{},en,
+hi there,GREETING,{},en,
+こんにちは,GREETING,{},ja,
+やあ,GREETING,{},ja,
+menu on,MENU_ON,,en,added new intents 2025-11-11
+turn on the menu,MENU_ON,,en,added new intents 2025-11-11
+open menu,MENU_ON,,en,added new intents 2025-11-11
+show the menu,MENU_ON,,en,added new intents 2025-11-11
+display menu,MENU_ON,,en,added new intents 2025-11-11
+bring up the menu,MENU_ON,,en,added new intents 2025-11-11
+activate menu,MENU_ON,,en,added new intents 2025-11-11
+pop up the menu,MENU_ON,,en,added new intents 2025-11-11
+open the main menu,MENU_ON,,en,added new intents 2025-11-11
+menu please,MENU_ON,,en,added new intents 2025-11-11
+メニューオン,MENU_ON,,ja,added new intents 2025-11-11
+メニューを開いて,MENU_ON,,ja,added new intents 2025-11-11
+メニュー表示して,MENU_ON,,ja,added new intents 2025-11-11
+メニュー出して,MENU_ON,,ja,added new intents 2025-11-11
+メニューを起動,MENU_ON,,ja,added new intents 2025-11-11
+メインメニューを開いて,MENU_ON,,ja,added new intents 2025-11-11
+メニューを見せて,MENU_ON,,ja,added new intents 2025-11-11
+メニューお願いします,MENU_ON,,ja,added new intents 2025-11-11
+menu off,MENU_OFF,,en,added new intents 2025-11-11
+turn off the menu,MENU_OFF,,en,added new intents 2025-11-11
+close menu,MENU_OFF,,en,added new intents 2025-11-11
+hide the menu,MENU_OFF,,en,added new intents 2025-11-11
+dismiss the menu,MENU_OFF,,en,added new intents 2025-11-11
+remove the menu,MENU_OFF,,en,added new intents 2025-11-11
+collapse the menu,MENU_OFF,,en,added new intents 2025-11-11
+close the main menu,MENU_OFF,,en,added new intents 2025-11-11
+メニューオフ,MENU_OFF,,ja,added new intents 2025-11-11
+メニューを閉じて,MENU_OFF,,ja,added new intents 2025-11-11
+メニューを隠して,MENU_OFF,,ja,added new intents 2025-11-11
+メニューを消して,MENU_OFF,,ja,added new intents 2025-11-11
+メニュー閉じる,MENU_OFF,,ja,added new intents 2025-11-11
+メニューを非表示,MENU_OFF,,ja,added new intents 2025-11-11
+car demo,CAR_DEMO,,en,added new intents 2025-11-11
+enter car demo,CAR_DEMO,,en,added new intents 2025-11-11
+start car demo,CAR_DEMO,,en,added new intents 2025-11-11
+go to car demo,CAR_DEMO,,en,added new intents 2025-11-11
+open car demo,CAR_DEMO,,en,added new intents 2025-11-11
+car mode,CAR_DEMO,,en,added new intents 2025-11-11
+switch to car mode,CAR_DEMO,,en,added new intents 2025-11-11
+enable car mode,CAR_DEMO,,en,added new intents 2025-11-11
+カーデモ,CAR_DEMO,,ja,added new intents 2025-11-11
+カーデモ開始,CAR_DEMO,,ja,added new intents 2025-11-11
+カーデモに入って,CAR_DEMO,,ja,added new intents 2025-11-11
+カーデモを開いて,CAR_DEMO,,ja,added new intents 2025-11-11
+カーモード,CAR_DEMO,,ja,added new intents 2025-11-11
+カーモードに切り替え,CAR_DEMO,,ja,added new intents 2025-11-11
+カーモードをオンにして,CAR_DEMO,,ja,added new intents 2025-11-11
+gesture,GESTURE,,en,added new intents 2025-11-11
+gesture mode,GESTURE,,en,added new intents 2025-11-11
+switch to gesture mode,GESTURE,,en,added new intents 2025-11-11
+enable gestures,GESTURE,,en,added new intents 2025-11-11
+use gestures,GESTURE,,en,added new intents 2025-11-11
+turn on gesture control,GESTURE,,en,added new intents 2025-11-11
+go to gesture,GESTURE,,en,added new intents 2025-11-11
+ジェスチャー,GESTURE,,ja,added new intents 2025-11-11
+ジェスチャーモード,GESTURE,,ja,added new intents 2025-11-11
+ジェスチャーモードにして,GESTURE,,ja,added new intents 2025-11-11
+ジェスチャーを有効にして,GESTURE,,ja,added new intents 2025-11-11
+ジェスチャー操作オン,GESTURE,,ja,added new intents 2025-11-11
+ジェスチャーに切り替え,GESTURE,,ja,added new intents 2025-11-11
+voice,VOICE,,en,added new intents 2025-11-11
+voice mode,VOICE,,en,added new intents 2025-11-11
+voice recognition,VOICE,,en,added new intents 2025-11-11
+start voice recognition,VOICE,,en,added new intents 2025-11-11
+enable voice control,VOICE,,en,added new intents 2025-11-11
+switch to voice,VOICE,,en,added new intents 2025-11-11
+turn on voice,VOICE,,en,added new intents 2025-11-11
+use voice,VOICE,,en,added new intents 2025-11-11
+ボイス,VOICE,,ja,added new intents 2025-11-11
+ボイスモード,VOICE,,ja,added new intents 2025-11-11
+音声認識,VOICE,,ja,added new intents 2025-11-11
+音声認識を開始,VOICE,,ja,added new intents 2025-11-11
+音声操作を有効にして,VOICE,,ja,added new intents 2025-11-11
+音声に切り替え,VOICE,,ja,added new intents 2025-11-11
+ボイスオン,VOICE,,ja,added new intents 2025-11-11
+音声オン,VOICE,,ja,added new intents 2025-11-11
+backend,BACKEND,,en,added new intents 2025-11-11
+open backend,BACKEND,,en,added new intents 2025-11-11
+go to backend,BACKEND,,en,added new intents 2025-11-11
+show backend,BACKEND,,en,added new intents 2025-11-11
+backend panel,BACKEND,,en,added new intents 2025-11-11
+switch to backend,BACKEND,,en,added new intents 2025-11-11
+enter backend,BACKEND,,en,added new intents 2025-11-11
+バックエンド,BACKEND,,ja,added new intents 2025-11-11
+バックエンドを開く,BACKEND,,ja,added new intents 2025-11-11
+バックエンドへ,BACKEND,,ja,added new intents 2025-11-11
+バックエンド表示,BACKEND,,ja,added new intents 2025-11-11
+バックエンドに切り替え,BACKEND,,ja,added new intents 2025-11-11
+バックエンドに入る,BACKEND,,ja,added new intents 2025-11-11
+proceed via menu,MENU_PROCEED,,en,added new intents 2025-11-11
+go through the menu,MENU_PROCEED,,en,added new intents 2025-11-11
+navigate using the menu,MENU_PROCEED,,en,added new intents 2025-11-11
+continue through menu,MENU_PROCEED,,en,added new intents 2025-11-11
+use menu to proceed,MENU_PROCEED,,en,added new intents 2025-11-11
+メニュー経由で進行,MENU_PROCEED,,ja,added new intents 2025-11-11
+メニューから進む,MENU_PROCEED,,ja,added new intents 2025-11-11
+メニューで進行,MENU_PROCEED,,ja,added new intents 2025-11-11
+メニューで続行,MENU_PROCEED,,ja,added new intents 2025-11-11
+メニューを使って進む,MENU_PROCEED,,ja,added new intents 2025-11-11
